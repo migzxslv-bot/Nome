@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>Explorador 3D · Rust + WebAssembly</title>
+</head>
+<body>
+  <script type="module">
+    // O Rust (src/lib.rs) constrói toda a interface e o mundo.
+    import init from './pkg/explorador3d.js';
+    init().catch(e => { document.body.textContent = 'Erro ao carregar: ' + e; });
+  </script>
+</body>
+</html>
